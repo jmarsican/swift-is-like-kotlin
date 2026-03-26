@@ -102,3 +102,6 @@ html
       .case (.name "Extensions") $ .pair
         .card (.lang Swift) $ pre.code $ code (@insert ../code/extensions.swift)
         .card (.lang Kotlin) $ pre.code $ code (@insert ../code/extensions.kt)
+      .case (.name "Enum") $ .pair
+        .card (.lang Swift) $ pre.code $ code (@insert ../code/enum.swift)
+        .card (.lang Kotlin) $ pre.code $ code (@insert ../code/enum.kt)
